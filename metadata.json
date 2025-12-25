@@ -1,0 +1,7 @@
+{
+  "name": "CivicSense - Infrastructure Complaint Management",
+  "description": "A high-performance citizen-to-authority platform for submitting and tracking infrastructure issues with AI-powered categorization and real-time transparency.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
